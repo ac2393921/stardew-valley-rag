@@ -1,3 +1,5 @@
 .venv
 stardew_dump
 data_txt
+.env
+__pycache__
